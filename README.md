@@ -8,7 +8,7 @@ Hi there! I'm **Bassel Alaa**, a passionate **Mobile Developer** who loves codin
 
 ### 📱 Mobile Development
 - **Flutter**: Dart, APIs, Firebase, Hive, BLoC (Cubit), Google Maps APIs, Clean Architecture, MVVM
-- **iOS Native**: Swift, UIKit, APIs, MVC
+- **iOS Native**: Objective-C, Swift, UIKit
 - **Android Native**: Java, Kotlin, XML, Jetpack Compose
 
 ### 🌐 Web Development
@@ -31,6 +31,7 @@ Hi there! I'm **Bassel Alaa**, a passionate **Mobile Developer** who loves codin
 - Java
 - Python
 - C
+- Objective-C
 - C++
 - C#
 - PHP
